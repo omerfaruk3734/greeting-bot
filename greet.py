@@ -1,0 +1,1 @@
+print("selam millet bu bir selamlaşma botudur")
